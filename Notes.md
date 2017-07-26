@@ -8,12 +8,12 @@
 
 ## Gameplay
 
-- Start menu:
+### Start menu
 	- no music
 	- start/share buttons
-- Intro:
+### Intro
 	- an animation of trump doing a speech with audio of speech / music and a briefing about the game
-- Level:
+### Level
 	- level start: a 'get ready' note plays for a few seconds without music
 	- an animation of trump and other participants plays along, until an avoid task comes
 	- background ceremony music
@@ -26,5 +26,5 @@
 	- if the avoid task is successful, the animation goes on until another avoid task / level completion
 	- on level completion, a 'congrats' note plays with an audio effect, and next level starts
 	- if the avoid task failed, a 'failed' note plays with an audio effect and a 'try again' button (restarts same level)
-- Game end:
+### Game end
 	- a 'game finished' note plays with music, restart/share buttons
