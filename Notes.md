@@ -1,5 +1,4 @@
-Avoid Trump
------------
+# Avoid Trump
 
 - minimialistic, flat look
 - white background
@@ -7,8 +6,8 @@ Avoid Trump
 	- sprites spawn upwards, above their starting tile
 	- sprites overlap other sprites that are 'behind' them
 
-Gameplay
---------
+## Gameplay
+
 - Start menu:
 	- no music
 	- start/share buttons
