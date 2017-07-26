@@ -17,7 +17,7 @@
 	- level start: a 'get ready' note plays for a few seconds without music
 	- an animation of trump and other participants plays along, until an avoid task comes
 	- background ceremony music
-	- avoid task:
+	- avoid task (quick-time event):
 		- the animation freezes
 		- ceremony music is replaced with (tense / clock) avoid music
 		- a series of one or more avoid signs starts
