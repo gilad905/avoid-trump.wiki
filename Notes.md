@@ -5,7 +5,7 @@ Avoid Trump
 - white background
 - semi-3D space:
 	- sprites spawn upwards, above their starting tile
-	- sprites overlap other sprites that are behind them
+	- sprites overlap other sprites that are 'behind' them
 
 Gameplay
 --------
