@@ -27,4 +27,4 @@
 	- on level completion, a 'congrats' note plays with an audio effect, and next level starts
 	- if the avoid task failed, a 'failed' note plays with an audio effect and a 'try again' button (restarts same level)
 - Game end
-	- a 'game finished' note plays with music, restart/share buttons
+	- a 'game finished' note plays with music, restart game/share buttons
