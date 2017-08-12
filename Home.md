@@ -1,10 +1,9 @@
 # Avoid Trump
 
 - minimialistic, flat look
-- white background
-- semi-3D space:
-	- sprites spawn upwards, above their starting tile
-	- sprites overlap other sprites that are 'behind' them
+- some background objects / textures
+- semi-3D space (45 degrees camera):
+	- sprites overlap other sprites that are 'behind' (above) them
 
 ## Gameplay
 
@@ -15,12 +14,12 @@
 	- an animation of trump doing a speech with audio of speech / music and a briefing about the game
 - Level
 	- level start: a 'get ready' note plays for a few seconds without music
-	- an animation of trump and other participants plays along, until an avoid task comes
 	- background ceremony music
+	- an animation of trump and other participants plays along, until an avoid task comes
 	- avoid task (quick-time event):
 		- the animation freezes
-		- ceremony music is replaced with (tense / clock) avoid music
-		- a series of one or more avoid signs starts
+		- ceremony music is replaced with tense/clock avoid music
+		- a series of one or more consecutive avoid signs starts
 		- avoid sign:
 			- displays somewhere in the background, showing the key(s) to press and the time running out. the location of the sign is different for each sign (but same for all occurrences of the same sign)
 	- if the avoid task is successful, the animation goes on until another avoid task / level completion
