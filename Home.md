@@ -25,9 +25,9 @@
 		- avoid sign:
 			- displays somewhere in the background, showing the key(s) to press and the time running out. the location / color / character of the sign are different each time
 	- if the avoid task is successful, the animation goes on until another avoid task / level completion
-	level completion:
+	- level completion:
 		- a 'congrats' frame shows with 'next level' button + some avoid task playbacks
-	level failed:
+	- level failed:
 		- a 'failed' frame shows with 'try again' button - goes to start of chapter
 - Game end
 	- a 'game finished' note plays with music, restart game/share buttons
