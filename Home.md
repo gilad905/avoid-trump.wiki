@@ -16,11 +16,11 @@
 	- a short chapter title frame (a separate state)
 - Level
 	- level start: a 'get ready' note plays for a few seconds without music
-	// - background ceremony music
+	- // background ceremony music
 	- an animation of trump and other participants plays along, until an avoid task comes
 	- avoid task (quick-time event):
 		- the animation freezes
-		// - ceremony music is replaced with tense/clock avoid music
+		- // ceremony music is replaced with tense/clock avoid music
 		- a series of one or more consecutive avoid signs starts
 		- avoid sign:
 			- displays somewhere in the background, showing the key(s) to press and the time running out. the location / color / character of the sign are different each time
