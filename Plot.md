@@ -3,5 +3,9 @@
 2. melania, red carpet
 3. melania, sitting in some ceremony
 
-### Chapter 2
+### Chapter 2 - The Shake, or - Pull & Yank
 - Introducing combos
+1. polish lady
+2. japanese PM, presidential office
+
+### Chapter 3 - The Cheek Attempt (kiss)
