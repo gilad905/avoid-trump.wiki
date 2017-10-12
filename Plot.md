@@ -9,3 +9,4 @@
 2. japanese PM, presidential office
 
 ### Chapter 3 - The Cheek Attempt (kiss)
+1. tiffany, some election ceremony
